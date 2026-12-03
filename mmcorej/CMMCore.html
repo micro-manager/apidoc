@@ -905,8 +905,8 @@ loadScripts(document, 'script');</script>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getGalvoPosition(java.lang.String,double%5B%5D,double%5B%5D)" class="member-name-link">getGalvoPosition</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;galvoLabel,
- double[]&nbsp;x_stage,
- double[]&nbsp;y_stage)</code></div>
+ double[]&nbsp;xPos,
+ double[]&nbsp;yPos)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>double</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getGalvoXMinimum(java.lang.String)" class="member-name-link">getGalvoXMinimum</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;galvoLabel)</code></div>
@@ -1238,7 +1238,7 @@ loadScripts(document, 'script');</script>
 <div class="block">Gets the max volume of the pump in uL</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>double</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getPumpPressureKPa(java.lang.String)" class="member-name-link">getPumpPressureKPa</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;pumplabel)</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getPumpPressureKPa(java.lang.String)" class="member-name-link">getPumpPressureKPa</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;pumpLabel)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Gets the pressure of the pump in kPa</div>
 </div>
@@ -1395,15 +1395,15 @@ loadScripts(document, 'script');</script>
 <div class="block">Obtains the current position of the X axis of the XY stage in microns.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getXYPosition(double%5B%5D,double%5B%5D)" class="member-name-link">getXYPosition</a><wbr>(double[]&nbsp;x_stage,
- double[]&nbsp;y_stage)</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getXYPosition(double%5B%5D,double%5B%5D)" class="member-name-link">getXYPosition</a><wbr>(double[]&nbsp;xPos,
+ double[]&nbsp;yPos)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Obtains the current position of the XY stage in microns.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getXYPosition(java.lang.String,double%5B%5D,double%5B%5D)" class="member-name-link">getXYPosition</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;xyStageLabel,
- double[]&nbsp;x_stage,
- double[]&nbsp;y_stage)</code></div>
+ double[]&nbsp;xPos,
+ double[]&nbsp;yPos)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getXYStageDevice()" class="member-name-link">getXYStageDevice</a>()</code></div>
@@ -2079,7 +2079,7 @@ XY stage device as a Point2D.Double.</div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setPumpFlowrate(java.lang.String,double)" class="member-name-link">setPumpFlowrate</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;pumpLabel,
- double&nbsp;volume)</code></div>
+ double&nbsp;flowrate)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Sets the flowrate of the pump in uL per second</div>
 </div>
@@ -2090,7 +2090,7 @@ XY stage device as a Point2D.Double.</div>
 <div class="block">Sets the max volume of the pump in uL</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setPumpPressureKPa(java.lang.String,double)" class="member-name-link">setPumpPressureKPa</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;pumplabel,
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setPumpPressureKPa(java.lang.String,double)" class="member-name-link">setPumpPressureKPa</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;pumpLabel,
  double&nbsp;pressure)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Sets the pressure of the pump in kPa</div>
@@ -6498,8 +6498,8 @@ See: https://github.com/micro-manager/micro-manager/issues/1984</div>
 <h3>getXYPosition</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">getXYPosition</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;xyStageLabel,
- double[]&nbsp;x_stage,
- double[]&nbsp;y_stage)</span>
+ double[]&nbsp;xPos,
+ double[]&nbsp;yPos)</span>
                    throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></span></div>
 <dl class="notes">
 <dt>Throws:</dt>
@@ -6512,8 +6512,8 @@ See: https://github.com/micro-manager/micro-manager/issues/1984</div>
 <section class="detail" id="getXYPosition(double[],double[])">
 <h3>getXYPosition</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">getXYPosition</span><wbr><span class="parameters">(double[]&nbsp;x_stage,
- double[]&nbsp;y_stage)</span>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">getXYPosition</span><wbr><span class="parameters">(double[]&nbsp;xPos,
+ double[]&nbsp;yPos)</span>
                    throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></span></div>
 <div class="block">Obtains the current position of the XY stage in microns. Uses the current XY stage device.</div>
 <dl class="notes">
@@ -7164,8 +7164,8 @@ See: https://github.com/micro-manager/micro-manager/issues/1984</div>
 <h3>getGalvoPosition</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">getGalvoPosition</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;galvoLabel,
- double[]&nbsp;x_stage,
- double[]&nbsp;y_stage)</span>
+ double[]&nbsp;xPos,
+ double[]&nbsp;yPos)</span>
                       throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></span></div>
 <dl class="notes">
 <dt>Throws:</dt>
@@ -7392,7 +7392,7 @@ See: https://github.com/micro-manager/micro-manager/issues/1984</div>
 <section class="detail" id="setPumpPressureKPa(java.lang.String,double)">
 <h3>setPumpPressureKPa</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setPumpPressureKPa</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;pumplabel,
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setPumpPressureKPa</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;pumpLabel,
  double&nbsp;pressure)</span>
                         throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></span></div>
 <div class="block">Sets the pressure of the pump in kPa</div>
@@ -7407,7 +7407,7 @@ See: https://github.com/micro-manager/micro-manager/issues/1984</div>
 <section class="detail" id="getPumpPressureKPa(java.lang.String)">
 <h3>getPumpPressureKPa</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">double</span>&nbsp;<span class="element-name">getPumpPressureKPa</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;pumplabel)</span>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">double</span>&nbsp;<span class="element-name">getPumpPressureKPa</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;pumpLabel)</span>
                           throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></span></div>
 <div class="block">Gets the pressure of the pump in kPa</div>
 <dl class="notes">
@@ -7551,7 +7551,7 @@ See: https://github.com/micro-manager/micro-manager/issues/1984</div>
 <h3>setPumpFlowrate</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setPumpFlowrate</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;pumpLabel,
- double&nbsp;volume)</span>
+ double&nbsp;flowrate)</span>
                      throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></span></div>
 <div class="block">Sets the flowrate of the pump in uL per second</div>
 <dl class="notes">
